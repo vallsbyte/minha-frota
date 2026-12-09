@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚗 minha-frota
+# minha-frota
 
 ```
 $ ./minha-frota --status
@@ -43,13 +43,13 @@ Meu pai aluga carros para motoristas. O controle era caderno + WhatsApp. Constru
  ┌────────────┐      ┌──────────────────────┐      ┌─────────────────────────┐
  │  celular   │◄────►│  Firebase Hosting    │      │  Google Apps Script     │
  │  / desktop │      │  index.html (SPA)    │      │  cron de avisos         │
- └─────┬──────┘      └──────────┬───────────┘      │  → e-mail + push (FCM)  │
+ └─────┬──────┘      └──────────┬───────────┘      │   e-mail + push (FCM)  │
        │  Auth (email/senha)    │                  └───────────┬─────────────┘
        ▼                        ▼                              │
  ┌────────────────────────────────────────────────────────────▼─┐
  │ Firestore (southamerica-east1)                               │
  │  users/{uid}/ cars · rentals · payments · maint · dispositivos│
- │  cadastros/{uid}  → pendente | aprovado | bloqueado           │
+ │  cadastros/{uid}   pendente | aprovado | bloqueado           │
  │  fotos · videos · videoPartes  (mídia em chunks de 900 KB)    │
  └──────────────────────────────────────────────────────────────┘
 ```
@@ -67,4 +67,4 @@ Meu pai aluga carros para motoristas. O controle era caderno + WhatsApp. Constru
 
 ---
 
-<sub>🔒 vitrine · o código-fonte é privado porque o sistema está em uso real com dados de clientes.</sub>
+<sub>vitrine · o código-fonte é privado porque o sistema está em uso real com dados de clientes.</sub>
